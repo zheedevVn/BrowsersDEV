@@ -1,0 +1,109 @@
+# Xcode
+#
+# gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
+
+## User settings
+xcuserdata/
+.DS_Store
+
+## Obj-C/Swift specific
+*.hmap
+
+## App packaging
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+## Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid checking in source code from Swift Package Manager dependencies.
+# Packages/
+# Package.pins
+# Package.resolved
+# *.xcodeproj
+#
+# Xcode automatically generates this directory with a .xcworkspacedata file and xcuserdata
+# hence it is not needed unless you have added a package configuration file to your project
+# .swiftpm
+
+# Workspace-level SwiftPM lockfile is a derived aggregate Xcode regenerates on open.
+# Nothing in CI consumes it (cache keys hash the per-project and per-package lockfiles),
+# and dependencies are pinned with `exact:`, so re-resolution is deterministic.
+# Tracking it only produced churn. The per-project Package.resolved files stay committed.
+DuckDuckGo.xcworkspace/xcshareddata/swiftpm/Package.resolved
+
+# Ignore Xcode Cloud configuration, which is not used by this repo.
+**/xcshareddata/xcodecloud/
+
+# fastlane
+#
+# It is recommended to not store the screenshots in the git repo.
+# Instead, use fastlane to re-generate the screenshots whenever they are needed.
+# For more information about the recommended setup visit:
+# https://docs.fastlane.tools/best-practices/source-control/#source-control
+
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Ruby
+vendor/
+
+# Python (bytecode caches from scripts/, e.g. translation-pr-checks hooks)
+__pycache__/
+*.pyc
+
+# Release
+node_modules/
+build/
+.build/
+.swiftpm/
+release/
+
+## Build generated
+DerivedData/
+xcodebuild.log
+tmp
+
+#VSCode
+buildServer.json
+.vscode/launch.json
+default.profraw
+
+# Claude
+.claude/settings.local.json
+
+# Cursor
+.cursor/
+
+# AI assistants
+.github/copilot-instructions.md
+docs/superpowers/
+
+/build-ui-tests
+
+# xcode-build-server files
+buildServer.json
+.compile
+/macOS/LocalPackages/PerformanceTest/Sources/PerformanceTest/SafariTestRunner/src/constants/metricsScript.js
+content-scope-scripts/
+privacy-configuration/
+.xcodebuildmcp/config.yaml
+.claude/worktrees
+
+# Snapshot references live in the SnapshotReferences submodule (see tech design).
+# Ignore all inline __Snapshots__ so redirected suites can never commit an inline fallback
+# (e.g. when the submodule isn't checked out). Suites still recorded inline because they call
+# point-free's assertSnapshot directly are re-included below until they're migrated.
+**/__Snapshots__/
+!macOS/UnitTests/URLDragPreviewProvider/__Snapshots__/
+!macOS/UnitTests/URLDragPreviewProvider/__Snapshots__/**
+
+# Codex will sometimes create artifacts, e.g. screenshots and videos in this location.
+.codex-artifacts/
+
